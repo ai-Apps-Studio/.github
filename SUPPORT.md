@@ -10,6 +10,6 @@ For **Vantages Sovereign OS (VOS)**, **Acta CMS**, EU AI Act / NIST AI RMF / ISO
 
 - **GitHub Organization:** [`github.com/vantages-ai`](https://github.com/vantages-ai)
 - **Platform Front Door:** [`https://vantages.app`](https://vantages.app)
-- **1-Click AI Readiness Scan:** [`https://aiacts.app/scan`](https://aiacts.app/scan)
+- **1-Click AI Readiness Scan:** [`https://vantages.app/scan`](https://vantages.app/scan)
 - **Founder Profile:** [`github.com/ai-Apps-coder`](https://github.com/ai-Apps-coder)
 - **Direct Contact:** `hello@vantages.app`
